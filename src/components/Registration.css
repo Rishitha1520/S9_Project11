@@ -1,0 +1,134 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f5f4, #e4e7e7);
+  color: #000;
+}
+
+/* Center form */
+.form-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container */
+.form-container {
+  background: #ffffff;
+  padding: 30px 35px;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #000;
+  letter-spacing: 1px;
+}
+
+/* Table */
+.form-table {
+  width: 100%;
+}
+
+/* Labels */
+.label-cell {
+  padding: 10px 5px;
+  font-weight: 500;
+  color: #000;
+}
+
+/* Inputs */
+.input-cell input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d6d3d1;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+  background: #ffffff;   /* ✅ white background */
+  color: #000000;        /* ✅ black typing text */
+  caret-color: #000000;  /* ✅ visible cursor */
+}
+
+/* Autofill fix */
+input:-webkit-autofill {
+  -webkit-text-fill-color: #000000;
+}
+
+/* Focus */
+.input-cell input:focus {
+  border-color: #78716c;
+  box-shadow: 0 0 0 2px rgba(120, 113, 108, 0.15);
+}
+
+/* Placeholder */
+.input-cell input::placeholder {
+  color: #555;
+}
+
+/* Buttons */
+.btn-group {
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 10px 18px;
+  margin: 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Submit */
+.btn-primary {
+  background: #78716c;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #57534e;
+}
+
+/* Reset */
+.btn-secondary {
+  background: #e7e5e4;
+  color: #000;
+}
+
+.btn-secondary:hover {
+  background: #d6d3d1;
+}
+
+/* Disabled */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Validation text */
+.input-cell div {
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .form-container {
+    width: 90%;
+    padding: 25px;
+  }
+}
